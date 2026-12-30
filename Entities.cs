@@ -49,9 +49,9 @@ internal class OrderItemEntity
     public required string OrderId { get; set; }
 }
 
-[Table("purchase_order", Schema = "accounting")]
+[Table("order", Schema = "accounting")]
 [PrimaryKey(nameof(Id))]
-internal class OrderEntity
+internal class PurchaseOrderEntity
 {
     [Column("order_id")]
     public required string Id { get; set; }
